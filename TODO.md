@@ -1,0 +1,2 @@
+- Compléter le README (image de l'app + explication du fonctionnement)
+- Passer le README et les descriptions de function en anglais
